@@ -1,47 +1,84 @@
-# Convert to it! — Native Rust port
+<div align="center">
 
-**Truly universal, on-device file converter — now as a native desktop app and CLI written in Rust.**
+<img src="docs/assets/icon.png" alt="Convert to it! app icon" width="104" />
 
-This repository is a fork of [p2r3/convert](https://github.com/p2r3/convert). Alongside the original web app source, it contains a native Rust port under [`rust/`](rust/): **convert-gui**, a desktop application that mirrors the original "Convert to it!" screens and workflow, and **convert-rs**, a command-line tool built on the same conversion engine.
+# Convert to it! — Native Rust Port
 
-No Electron, no Node.js, no browser: the GUI is rendered with [egui/eframe](https://github.com/emilk/egui), and the conversion engine, format catalog, graph search and handlers are pure Rust.
+**Truly universal, on-device file converter — a native desktop app and CLI written in pure Rust.**
 
-<p align="center">
-  <img src="rust/docs/screenshots/upload.png" alt="Convert to it! upload screen" width="49%">
-  <img src="rust/docs/screenshots/formats.png" alt="Convert to it! format explorer" width="49%">
-</p>
-<p align="center">
-  <img src="rust/docs/screenshots/run.png" alt="Conversion finished screen" width="49%">
-</p>
+[![Latest release](https://img.shields.io/github/v/release/pepitopro123123/convert?style=flat-square&label=release&color=2383e2)](https://github.com/pepitopro123123/convert/releases/latest)
+[![License](https://img.shields.io/badge/license-GPL--2.0--or--later-2ea043?style=flat-square)](LICENSE)
+[![Rust edition](https://img.shields.io/badge/rust-edition%202024-dea584?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#download)
+[![Tests](https://img.shields.io/badge/tests-90%20passing-2ea043?style=flat-square)](#testing--verification)
+
+<br />
+
+<a href="https://github.com/pepitopro123123/convert/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-latest_release-2383e2?style=for-the-badge&logo=github&logoColor=white" height="36"></a>
+<a href="#command-line-convert-rs"><img alt="CLI reference" src="https://img.shields.io/badge/CLI_reference-convert--rs-1f2328?style=for-the-badge" height="36"></a>
+
+<br /><br />
+
+<img src="docs/screenshots/formats.png" alt="Convert to it! native desktop app showing the format explorer with 29 output formats" width="860" />
+
+<sub>The native format explorer — every format shown is compiled into the application.</sub>
+
+</div>
+
+## Overview
+
+This repository is a native Rust port of [p2r3/convert](https://github.com/p2r3/convert). One conversion engine powers two front ends: **convert-gui**, a desktop application that mirrors the original "Convert to it!" screens and workflow, and **convert-rs**, a scriptable command-line converter.
+
+This fork is a Rust-only repository. The original web app source is not included here — it remains upstream at [p2r3/convert](https://github.com/p2r3/convert) and runs at [convert.to.it](https://convert.to.it/).
+
+**No Electron, no Node.js, no browser.** The interface is painted natively with [egui/eframe](https://github.com/emilk/egui), and format detection, route search, settings handling and every handler are implemented in pure Rust.
+
+## Highlights
+
+- **One engine, two front ends.** The desktop GUI and the CLI share the same format catalog, conversion graph and handlers.
+- **Graph-powered conversions.** Routes can chain through intermediate formats — for example `TOON → JSON → BSON` or `ANI → CUR → ICO` — with dead-end fallback matching the original converter.
+- **On-device by design.** Files are read and written locally; there is no server, upload step or external runtime to install.
+- **Small, self-contained binaries.** Around 11.5 MB for the GUI and 2.2 MB for the CLI, with fonts embedded. No installer required.
+- **Faithful to the original.** Behavior was ported from the TypeScript implementation and checked against recorded oracle fixtures for handlers, detection, traversal and GUI ranking logic.
 
 ## Download
 
-Grab the latest Windows x64 binaries from the [Releases](https://github.com/pepitopro123123/convert/releases/latest) page:
+Grab the latest Windows x64 build from the [Releases](https://github.com/pepitopro123123/convert/releases/latest) page:
 
-| Asset | What it is |
-| --- | --- |
-| `convert-gui.exe` | Native desktop GUI (single executable, no installer needed) |
-| `convert-rs.exe` | Command-line converter |
-| `convert-gui.ico` | App icon, useful for creating a shortcut |
+| | Windows x64 |
+| :-- | :-- |
+| **Desktop GUI** | [`convert-gui.exe`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-gui.exe) — single executable, no installer needed |
+| **Command line** | [`convert-rs.exe`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-rs.exe) — terminal converter built on the same engine |
+| **App icon** | [`convert-gui.ico`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-gui.ico) — optional icon for a desktop shortcut |
 
-> The executables are unsigned, so Windows SmartScreen may warn about an unknown publisher. Do **not** rename `convert-rs.exe` to `convert.exe`: Windows already ships a `convert.exe` in `System32` that shadows it on `PATH`.
+> **Notes**
+> - The executables are currently unsigned, so Windows SmartScreen may warn about an unknown publisher.
+> - Keep the CLI binary named `convert-rs.exe`. Windows already ships `C:\Windows\System32\convert.exe`, which shadows a binary named `convert` on `PATH`.
 
 ## Desktop GUI
+
+<p align="center">
+  <img src="docs/screenshots/upload.png" alt="Convert to it! upload screen" width="49%">
+  <img src="docs/screenshots/run.png" alt="Convert to it! finished conversion screen" width="49%">
+</p>
+<p align="center"><sub>Left: upload screen. Right: a finished conversion with its route and logs.</sub></p>
 
 1. Run `convert-gui.exe`, then click the big box to pick one or more files, or drag and drop them onto the window. Files added in the same batch must share the same extension.
 2. Confirm the auto-detected input format (or choose another one) and press **Next**.
 3. Search, filter by category, or browse the ranked format grid, then pick the output format.
 4. Press **Convert** and follow the progress, logs and per-step route (for example `TOON → JSON via toon → json`).
-5. When it finishes, press **Save ...** to reveal the output file in Explorer. Use the settings panel (sliders icon, top right) to choose an output folder and to select **Rename** (`name (1).ext`) or **Overwrite** when a file already exists.
+5. When it finishes, press **Save ...** to reveal the output file in Explorer. The settings panel (sliders icon, top right) lets you choose an output folder and select **Rename** (`name (1).ext`) or **Overwrite** when a file already exists.
 
-Other screens:
+Also included:
 
-- **App settings** (gear icon): light/dark theme toggle, plus info about the compiled handlers and format counts.
-- **Help & Info**: how-to and background.
-- **Formats**: an explorer of the formats compiled into the current build.
-- **Logs / errors**: failed conversions show the error and offer **Try again**; running conversions can be paused or discarded.
+- **App settings** (gear icon): light/dark theme toggle, plus counts of the handlers and formats compiled into the current build.
+- **Help & Info**: how-to steps, why on-device conversion matters, and a link to the original help video.
+- **Formats**: an explorer of every format available in the current build.
+- **Logs and errors**: failed conversions show the error and offer **Try again**; running conversions can be paused or discarded.
 
 ## Command line (`convert-rs`)
+
+`convert-rs.exe` exposes the same conversion engine from a terminal:
 
 ```powershell
 convert-rs convert sample.toon --to json
@@ -53,67 +90,143 @@ convert-rs list handlers
 convert-rs --help
 ```
 
-`convert` accepts `--from`, `--handler`, `--mime`, `--output`, `--set key=value`, `--simple`, `--strict-settings`, `--overwrite`, `--debug` and `--json`; run `convert-rs <command> --help` for details. Data commands support `--json`; exit codes are `0` on success, `1` on a runtime error and `2` on a usage error.
+Example output — the second command reaches BSON through an automatic intermediate step:
+
+```text
+> convert-rs convert sample.toon --to json
+via toon -> json
+wrote .\sample.json (25 bytes)
+
+> convert-rs convert sample.toon --to bson --output out
+via toon -> json -> bson
+wrote out\sample.bson (30 bytes)
+```
+
+| Command | Purpose |
+| :-- | :-- |
+| `convert-rs convert <files...> --to <format>` | Run a conversion and write the outputs |
+| `convert-rs search <files...> --to <format>` | List candidate conversion routes without running them |
+| `convert-rs detect <files...>` | Show which input formats a file matches |
+| `convert-rs list formats [--available] [--category <cat>]` | List known formats or formats available in this build |
+| `convert-rs list handlers` | List the compiled-in handlers |
+| `convert-rs help` / `version` | Show help or the version |
+
+`convert` accepts `--from`, `--handler`, `--mime`, `-o`/`--output`, `--set key=value`, `--simple`, `--strict-settings`, `--overwrite`, `--debug` and `--json`; run `convert-rs <command> --help` for details. Data commands support `--json`. Exit codes are `0` on success, `1` on a runtime error and `2` on a usage error.
 
 ## Supported formats
 
-The port currently compiles **9 handlers** into the binary. After deduplicating by format identifier, the catalog offers **42 input formats** and **29 target formats**; conversions can chain steps through the graph (for example `toon → json → bson`).
+The current build compiles **9 handlers**, giving **42 input formats** and **29 output formats** after deduplicating by format identifier. Conversions can chain steps through the handler graph to reach a target format.
 
-| Handler | What it converts |
-| --- | --- |
-| `bson` | JSON ↔ BSON |
-| `curani` | Microsoft Windows ANI, CUR and ICO |
-| `exeToBat` | Windows x64 EXE → self-contained batch wrapper (Base64 payload extracted with `certutil`) |
-| `htmlEmbed` | PNG, JPEG, WebP, GIF, SVG, MP4, MP3 and plain text → single-file HTML embed |
-| `minecraftLang` | JSON ↔ Minecraft `.lang` |
-| `textEncoding` | Plain text between UTF-8 (with/without BOM), UTF-16 LE/BE, UTF-32 LE/BE, UTF-1, UTF-7, UTF-8-Mod and UTF-EBCDIC |
-| `textToSource` | Plain text → Python, JavaScript, C, C++, Go, Windows batch, shell, C# or Rust source |
-| `toon` | JSON ↔ TOON (Token-Oriented Object Notation) |
-| `wavebreak` | 19 raw PCM sample formats (8–32-bit integer and 32/64-bit float, little/big-endian) → WAV |
+| Handler | Converts | Details |
+| :-- | :-- | :-- |
+| `bson` | JSON ↔ BSON | Pure-Rust BSON serialization and deserialization, including extended types such as Decimal128, Date, DBRef, UUID and `$convertArrayRoot`. |
+| `curani` | ANI, CUR, ICO | Windows animated cursors and icons with all nine conversion paths, including multi-step fallbacks such as `ANI → CUR → ICO`. |
+| `exeToBat` | EXE → Windows batch | Emits a self-extracting `.bat` wrapper with a Base64 payload decoded through `certutil`. |
+| `htmlEmbed` | PNG, JPEG, WebP, GIF, SVG, plain text, MP4, MP3 → HTML | Packages media as a single self-contained HTML file. |
+| `minecraftLang` | JSON ↔ Minecraft `.lang` | Preserves JavaScript property order when converting language files. |
+| `textEncoding` | Plain-text encodings | Includes UTF-8 (with or without BOM), UTF-16 LE/BE, UTF-32 LE/BE, UTF-1, UTF-7, UTF-8-Mod and UTF-EBCDIC, plus a generic text format. |
+| `textToSource` | Plain text → source code | Emits Python, JavaScript, C, C++, Go, Windows batch, shell, C# or Rust source containing the input text. |
+| `toon` | JSON ↔ TOON | Token-Oriented Object Notation encoder and decoder with strict defaults and line-numbered diagnostics. |
+| `wavebreak` | Raw PCM → WAV | 18 raw sample layouts: 8/16/24/32-bit integer and 32/64-bit float, little- and big-endian. |
 
-The original web app has many more handlers, including browser/WASM- and npm-bound ones. Porting status, verified behaviors and known gaps are documented in [`rust/HANDOFF.md`](rust/HANDOFF.md). The format explorer and CLI catalog update automatically when handlers are registered in `convert-cli`.
+The original web app offers many more handlers, including browser/WASM- and npm-bound ones. Porting status, verified behaviors and known gaps are tracked in [`HANDOFF.md`](HANDOFF.md). The format explorer and CLI catalog update automatically when handlers are registered in `convert-cli`.
+
+## Architecture
+
+```text
+convert/
+├── convert-core/   Core library: format catalog, settings and options, MIME normalization,
+│                   format detection, traversal graph, priority queue, 9 handlers, LZH codec
+├── convert-cli/    convert-rs: handler registry, format resolver, conversion engine,
+│                   text/JSON output, integration tests
+├── convert-gui/    Native desktop app (egui/eframe 0.38 + rfd 0.18): hand-painted UI,
+│                   format catalog and ranking, worker pipeline, embedded Inter fonts
+├── settings-rs/    Verification crate for the original Settings.ts semantics with recorded
+│                   cases (separate excluded crate, not part of the default workspace tests)
+├── scripts/        Porting-time data generators for shared format and MIME tables
+├── docs/           README assets and application screenshots
+├── DECISIONS.md    Architecture decision records (ADR-001..ADR-018)
+├── HANDOFF.md      Status, verification evidence, next steps and gotchas
+├── MAP.md          Source-to-Rust mapping per module
+└── GLOSSARY.md     Glossary of original and Rust names
+```
+
+**How a conversion runs**
+
+1. **Resolve candidates.** The input format is detected from the file name, extension, MIME hint or an explicit `--from` override; target formats accept identifiers, short names, internal names, extensions or MIME types.
+2. **Search the graph.** The traversal graph looks for the lowest-cost chain of handlers from source to target. When settings are present, a strict search runs first and the engine falls back to a relaxed search if no path honors every option.
+3. **Execute and recover.** Each step runs synchronously on in-memory data. If a path fails, its executed prefix becomes a graph dead end and the search retries, turning direct refusals into multi-step routes.
+4. **Write outputs.** Results go to the chosen folder (or next to the input), honoring overwrite protection and auto-renaming. The GUI reports per-step progress and logs on a worker thread.
 
 ## Build from source
 
-Requires a recent stable [Rust toolchain](https://rustup.rs/) (the workspace uses edition 2024).
+Requires a recent stable [Rust toolchain](https://rustup.rs/) with Rust 2024 edition support and a Windows x64 environment.
 
 ```powershell
 git clone https://github.com/pepitopro123123/convert.git
-cd convert\rust
+cd convert
 cargo build --release --workspace
-cargo test --workspace
+cargo test --workspace --no-fail-fast
 ```
 
-The release binaries are written to `rust\target\release\convert-gui.exe` and `rust\target\release\convert-rs.exe`. The test suite contains 90 tests, including oracle fixtures recorded from the original TypeScript implementation for the ported handlers.
+The release binaries are written to `target\release\convert-gui.exe` and `target\release\convert-rs.exe`.
 
-If you want the original browser version instead, see the upstream project at [p2r3/convert](https://github.com/p2r3/convert).
+## Testing & verification
 
-## Repository layout
+The workspace test suite has **90 tests** and passes from the clean Rust-only tree:
 
-| Path | Contents |
-| --- | --- |
-| `rust/convert-core/` | Core library: formats, settings, MIME normalization, detection, traversal graph, 9 handlers and the LZH codec |
-| `rust/convert-cli/` | `convert-rs` CLI and the conversion engine |
-| `rust/convert-gui/` | Native desktop GUI (egui/eframe 0.38 + rfd 0.18), embedded Inter fonts, format catalog/ranking |
-| `rust/settings-rs/` | napi verification unit for the original `Settings.ts` |
-| `rust/DECISIONS.md` | Architecture decision records (ADR-001..ADR-017) |
-| `rust/HANDOFF.md` | Current status, verification evidence, next steps and gotchas |
-| `rust/MAP.md` | Source-to-Rust mapping and test/release evidence |
-| `rust/GLOSSARY.md` | Glossary of original and Rust names |
-| `src/`, `docs/`, ... | Original upstream web app source (kept from `p2r3/convert`) |
+```powershell
+cargo test --workspace --no-fail-fast
+```
 
-## Issues and pull requests
+| Suite | Tests | Coverage |
+| :-- | --: | :-- |
+| `convert-cli` integration | 12 | Convert, search, detect, lists, settings, errors, output handling |
+| `convert-core` unit | 34 | Core API, formats, settings, detection, priority queue, traversal graph |
+| Handler integration | 4 | Recorded oracle cases across handlers |
+| `lzh` codec | 8 | LZH decoding and encoding fixtures |
+| `textEncoding` | 1 | 293 oracle cases |
+| `curani` + `exeToBat` | 1 | 116 oracle cases |
+| `bson` | 2 | 210 oracle cases and malformed-input checks |
+| `toon` | 3 | 605 oracle cases, malformed input and MIME errors |
+| Traversal graph | 11 | Search cost and candidate ordering |
+| `convert-gui` unit | 14 | Catalog counts, detection, search, ranking, job pipeline |
+| **Total** | **90** | |
+
+Fixtures under `convert-core/tests/fixtures/` were generated from the original TypeScript oracles and kept as read-only evidence. The separate `settings-rs` crate records its own 503-case verification gate.
+
+## Known limitations
+
+- **Partial handler coverage.** Nine handlers are ported. The upstream web app has additional handlers that depend on browser/WASM or npm-only packages; those are not part of this build yet.
+- **Unsigned Windows binaries.** Builds currently target Windows x64 only and are not code-signed, so SmartScreen may warn on first launch.
+- **Same-extension batches.** Files added to one GUI conversion batch must share the same extension.
+- **CLI naming.** The binary is named `convert-rs.exe` to avoid colliding with Windows' built-in `convert.exe`.
+
+## Documentation
+
+| Document | What it covers |
+| :-- | :-- |
+| [`HANDOFF.md`](HANDOFF.md) | Current port status, verified behavior, next steps and gotchas |
+| [`DECISIONS.md`](DECISIONS.md) | Architecture decision records (ADR-001..ADR-018) |
+| [`MAP.md`](MAP.md) | Mapping from original TypeScript modules to Rust crates and tests |
+| [`GLOSSARY.md`](GLOSSARY.md) | Original and Rust terminology |
+
+## Contributing
 
 Issues and pull requests are welcome in this fork:
 
-- **Bugs / questions:** open an [issue](https://github.com/pepitopro123123/convert/issues) with what you ran, what you expected and what happened (include the input format, target format and any error text).
+- **Bugs and questions:** open an [issue](https://github.com/pepitopro123123/convert/issues) with what you ran, what you expected and what happened, including the input format, target format and any error text.
 - **Pull requests:** fork the repository, branch from `master`, and open a PR against `pepitopro123123/convert:master` with a short description of the change and how you tested it. For larger changes, please open an issue first.
 
-This fork is focused on the native Rust port. If you want to contribute a handler to the original web app, please do that upstream at [p2r3/convert](https://github.com/p2r3/convert) and follow its contribution guidelines.
+This fork is focused on the native Rust port. If you want to contribute a handler to the original web app, please do that upstream at [p2r3/convert](https://github.com/p2r3/convert).
 
-## Credits and license
+## Credits & license
 
-- Original **Convert to it!** by [p2r3](https://github.com/p2r3) and contributors: https://github.com/p2r3/convert and https://convert.to.it/.
-- Rust port, native GUI and CLI: code and documentation under `rust/`.
+- Original **Convert to it!** by [p2r3](https://github.com/p2r3) and contributors: [p2r3/convert](https://github.com/p2r3/convert) and [convert.to.it](https://convert.to.it/).
+- Native Rust port, desktop GUI and CLI: code and documentation in this repository.
 - License: [GPL-2.0-or-later](LICENSE), same as the original project.
-- Embedded Inter fonts are © The Inter Project Authors, licensed under the SIL Open Font License 1.1 (see `rust/convert-gui/assets/Inter-LICENSE.txt`).
+- Embedded Inter fonts are © The Inter Project Authors, licensed under the SIL Open Font License 1.1 (see [`convert-gui/assets/Inter-LICENSE.txt`](convert-gui/assets/Inter-LICENSE.txt)).
+
+<div align="center">
+<sub>Built with Rust, egui/eframe and rfd. Original "Convert to it!" by p2r3 and contributors.</sub>
+</div>
