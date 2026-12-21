@@ -1,0 +1,19 @@
+[package]
+name = "convert-core"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+description = "Rust port of the portable conversion core of p2r3/convert"
+publish = false
+
+[lib]
+name = "convert_core"
+path = "src/lib.rs"
+
+[dependencies]
+chrono = "0.4"
+encoding_rs = "0.8"
+indexmap = { version = "2", features = ["serde"] }
+regress = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }

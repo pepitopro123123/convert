@@ -1,0 +1,21 @@
+[package]
+name = "convert-cli"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+description = "Native command-line front end for the Rust port of p2r3/convert"
+publish = false
+
+[[bin]]
+name = "convert-rs"
+path = "src/main.rs"
+
+[lib]
+name = "convert_cli"
+path = "src/lib.rs"
+
+[dependencies]
+convert-core = { path = "../convert-core" }
+indexmap = { version = "2", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }

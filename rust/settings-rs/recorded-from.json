@@ -1,0 +1,73 @@
+{
+  "unit": "src/Settings.ts",
+  "files": 2,
+  "fingerprint": "c34cab9499d591f9",
+  "file_sha256": {
+    "src/FormatHandler.ts": "0bbf0f83447300d9be24b4a3edeb3102ccc4e342e7de813f7ffd64e6f299bbf1",
+    "src/Settings.ts": "cc50bbdf7b3fb741711419548c4ae7e239261f9821e2c80bd6330052eeac60cf"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": null
+  },
+  "cases": 503,
+  "cases_hash": "55096040f751d65d",
+  "coverage": {
+    "lines": 336,
+    "reached": 206,
+    "files": [
+      {
+        "file": "src/FormatHandler.ts",
+        "lines": 205,
+        "reached": 139,
+        "missed": "44-45, 51-53, 56-68, 76-78, 90-98, 101-104, 106-109, 111-113, 115-117, 119-121, 123-125, 204-206, 208-212, 216-223"
+      },
+      {
+        "file": "src/Settings.ts",
+        "lines": 131,
+        "reached": 67,
+        "missed": "62-64, 68-70, 75-78, 81-99, 102-108, 116-122, 124-128, 131-132, 136-149"
+      }
+    ]
+  },
+  "generated": 503,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "src/FormatHandler.ts",
+    "src/Settings.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "es-ES"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/settings-rs",
+      "--inputs",
+      "rust/settings-rs/inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

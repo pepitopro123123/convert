@@ -1,0 +1,2182 @@
+{
+  "deadEndTwo": [
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "deadEndCleared": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "deadEndOne": [],
+  "deadEndNoMatch": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "reqWidth1280": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "reqWidth0": [],
+  "reqHeight": [],
+  "reqEmpty": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "reqInline5": [],
+  "reqInline12_5": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "distributeSample": {
+    "unsupported": [
+      "height"
+    ],
+    "path": [
+      {
+        "handler": "canvasToBlob",
+        "format": "png",
+        "options": null
+      },
+      {
+        "handler": "meyda",
+        "format": "wav",
+        "options": null
+      },
+      {
+        "handler": "FFmpeg",
+        "format": "mp3",
+        "options": {
+          "width": 12.5
+        }
+      }
+    ]
+  },
+  "nonSimpleDummy": [],
+  "nonSimpleFF": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "unknownFrom": 0,
+  "unknownTo": 0,
+  "cancelPngMp3": {
+    "tInfinity": {
+      "calls": 1,
+      "count": 13,
+      "first": "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+      "last": "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+    },
+    "t1": {
+      "calls": 1,
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "t2": {
+      "calls": 1,
+      "count": 13,
+      "first": "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+      "last": "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+    }
+  },
+  "cancelPngZip": {
+    "tInfinity": {
+      "calls": 1,
+      "count": 54,
+      "first": "canvasToBlob:png>sevenZip:zip",
+      "last": "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip"
+    },
+    "t1": {
+      "calls": 1,
+      "count": 0,
+      "first": null,
+      "last": null
+    },
+    "t2": {
+      "calls": 1,
+      "count": 54,
+      "first": "canvasToBlob:png>sevenZip:zip",
+      "last": "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip"
+    },
+    "t3": {
+      "calls": 1,
+      "count": 54,
+      "first": "canvasToBlob:png>sevenZip:zip",
+      "last": "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip"
+    }
+  },
+  "costs": {
+    "pngFromTrue": [
+      [
+        "image/png(png)",
+        0
+      ],
+      [
+        "image/jpeg(jpeg)",
+        1.0999999999999999
+      ],
+      [
+        "image/svg+xml(svg)",
+        1.0999999999999999
+      ],
+      [
+        "audio/wav(wav)",
+        2.94
+      ],
+      [
+        "audio/mpeg(mp3)",
+        3.720751874963942
+      ],
+      [
+        "video/mp4(mp4)",
+        1.5207518749639422
+      ],
+      [
+        "ANY(ANY)",
+        20
+      ]
+    ],
+    "pngFromFalse": [
+      [
+        "image/png(png)",
+        0
+      ],
+      [
+        "image/jpeg(jpeg)",
+        1.0999999999999999
+      ],
+      [
+        "image/svg+xml(svg)",
+        1.0999999999999999
+      ],
+      [
+        "audio/wav(wav)",
+        2.94
+      ],
+      [
+        "audio/mpeg(mp3)",
+        3.720751874963942
+      ],
+      [
+        "video/mp4(mp4)",
+        1.5207518749639422
+      ]
+    ],
+    "pngToTrue": [
+      [
+        "image/png(png)",
+        0
+      ],
+      [
+        "image/jpeg(jpeg)",
+        1.5809473750504808
+      ],
+      [
+        "image/svg+xml(svg)",
+        1.1792481250360578
+      ],
+      [
+        "audio/wav(wav)",
+        3.54094737505048
+      ],
+      [
+        "audio/mpeg(mp3)",
+        5.04
+      ],
+      [
+        "video/mp4(mp4)",
+        1.4000000000000001
+      ],
+      [
+        "application/zip(zip)",
+        3.7
+      ]
+    ],
+    "pngToFalse": [
+      [
+        "image/png(png)",
+        0
+      ],
+      [
+        "image/jpeg(jpeg)",
+        1.5809473750504808
+      ],
+      [
+        "image/svg+xml(svg)",
+        1.1792481250360578
+      ],
+      [
+        "audio/wav(wav)",
+        3.54094737505048
+      ],
+      [
+        "audio/mpeg(mp3)",
+        5.04
+      ],
+      [
+        "video/mp4(mp4)",
+        1.4000000000000001
+      ],
+      [
+        "application/zip(zip)",
+        3.7
+      ]
+    ],
+    "mp3FromTrue": [
+      [
+        "image/png(png)",
+        5.04
+      ],
+      [
+        "image/jpeg(jpeg)",
+        5.22094737505048
+      ],
+      [
+        "image/svg+xml(svg)",
+        6.14
+      ],
+      [
+        "audio/wav(wav)",
+        1.6800000000000002
+      ],
+      [
+        "audio/mpeg(mp3)",
+        0
+      ],
+      [
+        "video/mp4(mp4)",
+        3.6399999999999997
+      ],
+      [
+        "ANY(ANY)",
+        20
+      ]
+    ],
+    "mp3ToTrue": [
+      [
+        "image/png(png)",
+        3.720751874963942
+      ],
+      [
+        "image/jpeg(jpeg)",
+        4.13094737505048
+      ],
+      [
+        "image/svg+xml(svg)",
+        4.9
+      ],
+      [
+        "audio/wav(wav)",
+        1.1500000000000001
+      ],
+      [
+        "audio/mpeg(mp3)",
+        0
+      ],
+      [
+        "video/mp4(mp4)",
+        2.2
+      ],
+      [
+        "application/zip(zip)",
+        3.7
+      ]
+    ],
+    "zipFromTrue": [
+      [
+        "image/png(png)",
+        3.7
+      ],
+      [
+        "image/jpeg(jpeg)",
+        3.7
+      ],
+      [
+        "image/svg+xml(svg)",
+        3.7
+      ],
+      [
+        "audio/wav(wav)",
+        3.7
+      ],
+      [
+        "audio/mpeg(mp3)",
+        3.7
+      ],
+      [
+        "video/mp4(mp4)",
+        3.7
+      ],
+      [
+        "ANY(ANY)",
+        1.1
+      ],
+      [
+        "application/zip(zip)",
+        0
+      ]
+    ],
+    "unknown": []
+  },
+  "custom_dsfalse_strictfalse": {
+    "nodes": [
+      {
+        "identifier": "image/png(png)",
+        "edges": [
+          0,
+          1,
+          4,
+          5,
+          9
+        ]
+      },
+      {
+        "identifier": "audio/wav(wav)",
+        "edges": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "identifier": "image/jpeg(jpeg)",
+        "edges": [
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "identifier": "ANY(ANY)",
+        "edges": [
+          8
+        ]
+      },
+      {
+        "identifier": "application/zip(zip)",
+        "edges": []
+      }
+    ],
+    "edges": [
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 2.091748125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "fromId": "image/png(png)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 4.95844737505048,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → audio (alpha)",
+            "cost": 1.4
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 1.4166992500144224
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "fromId": "audio/wav(wav)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 3.091748125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → image (alpha)",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 1,
+        "fromId": "audio/wav(wav)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 2.9984473750504805,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.8566992500144228
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.0744473750504806,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.5926992500144228
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "fromId": "image/png(png)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5317481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.0744473750504806,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.5926992500144228
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 2,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5317481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "fromId": "ANY(ANY)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 1.0792481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "fromId": "image/png(png)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "fromId": "audio/wav(wav)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      }
+    ]
+  },
+  "custom_dsfalse_stricttrue": {
+    "nodes": [
+      {
+        "identifier": "image/png(png)",
+        "edges": [
+          0,
+          1,
+          4,
+          5,
+          9
+        ]
+      },
+      {
+        "identifier": "audio/wav(wav)",
+        "edges": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "identifier": "image/jpeg(jpeg)",
+        "edges": [
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "identifier": "ANY(ANY)",
+        "edges": [
+          8
+        ]
+      },
+      {
+        "identifier": "application/zip(zip)",
+        "edges": []
+      }
+    ],
+    "edges": [
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 2.091748125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "fromId": "image/png(png)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 4.95844737505048,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → audio (alpha)",
+            "cost": 1.4
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 1.4166992500144224
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "fromId": "audio/wav(wav)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 3.091748125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → image (alpha)",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 1,
+        "fromId": "audio/wav(wav)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 2.9984473750504805,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.0125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.8566992500144228
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.0744473750504806,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.5926992500144228
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "fromId": "image/png(png)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5317481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.0744473750504806,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.5926992500144228
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 2,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5317481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.0025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "fromId": "ANY(ANY)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 1.0792481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "fromId": "image/png(png)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "fromId": "audio/wav(wav)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      }
+    ]
+  },
+  "custom_dstrue_strictfalse": {
+    "nodes": [
+      {
+        "identifier": "image/png(png)",
+        "edges": [
+          0,
+          1,
+          4,
+          5,
+          9
+        ]
+      },
+      {
+        "identifier": "audio/wav(wav)",
+        "edges": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "identifier": "image/jpeg(jpeg)",
+        "edges": [
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "identifier": "ANY(ANY)",
+        "edges": [
+          8
+        ]
+      },
+      {
+        "identifier": "application/zip(zip)",
+        "edges": []
+      }
+    ],
+    "edges": [
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 2.2042481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "fromId": "image/png(png)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 5.11594737505048,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → audio (alpha)",
+            "cost": 1.4
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 1.4616992500144224
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "fromId": "audio/wav(wav)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 3.2042481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → image (alpha)",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 1,
+        "fromId": "audio/wav(wav)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 3.1559473750504803,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.9016992500144227
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.105947375050481,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.6016992500144231
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "fromId": "image/png(png)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5542481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.105947375050481,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.6016992500144231
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 2,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5542481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "fromId": "ANY(ANY)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 1.0792481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "fromId": "image/png(png)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "fromId": "audio/wav(wav)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      }
+    ]
+  },
+  "custom_dstrue_stricttrue": {
+    "nodes": [
+      {
+        "identifier": "image/png(png)",
+        "edges": [
+          0,
+          1,
+          4,
+          5,
+          9
+        ]
+      },
+      {
+        "identifier": "audio/wav(wav)",
+        "edges": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "identifier": "image/jpeg(jpeg)",
+        "edges": [
+          6,
+          7,
+          11
+        ]
+      },
+      {
+        "identifier": "ANY(ANY)",
+        "edges": [
+          8
+        ]
+      },
+      {
+        "identifier": "application/zip(zip)",
+        "edges": []
+      }
+    ],
+    "edges": [
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 2.2042481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "fromId": "image/png(png)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 5.11594737505048,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → audio (alpha)",
+            "cost": 1.4
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 1.4616992500144224
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "fromId": "audio/wav(wav)",
+        "toId": "image/png(png)",
+        "handler": "alpha",
+        "cost": 3.2042481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → image (alpha)",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 1,
+        "to": 1,
+        "fromId": "audio/wav(wav)",
+        "toId": "audio/wav(wav)",
+        "handler": "alpha",
+        "cost": 3.1559473750504803,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.5)",
+            "cost": 1
+          },
+          {
+            "reason": "Download size (2.5 MB)",
+            "cost": 0.125
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.9016992500144227
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 0,
+        "fromId": "image/png(png)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.105947375050481,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.6016992500144231
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "fromId": "image/png(png)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5542481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 0,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/png(png)",
+        "handler": "beta",
+        "cost": 2.105947375050481,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (2 readers)",
+            "cost": 0.02924812503605781
+          },
+          {
+            "reason": "Lossy ×1.4",
+            "cost": 0.6016992500144231
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 2,
+        "to": 2,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "image/jpeg(jpeg)",
+        "handler": "beta",
+        "cost": 1.5542481250360576,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (2 formats)",
+            "cost": 0.05
+          },
+          {
+            "reason": "Quality (0.8)",
+            "cost": 0.3999999999999999
+          },
+          {
+            "reason": "Download size (0.5 MB)",
+            "cost": 0.025
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "fromId": "ANY(ANY)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 1.0792481250360577,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          }
+        ],
+        "kind": null
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "fromId": "image/png(png)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 1,
+        "to": 4,
+        "fromId": "audio/wav(wav)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category audio → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "fromId": "image/jpeg(jpeg)",
+        "toId": "application/zip(zip)",
+        "handler": "gamma",
+        "cost": 3.679248125036058,
+        "costs": [
+          {
+            "reason": "Base step",
+            "cost": 1
+          },
+          {
+            "reason": "Category image → archive (gamma)",
+            "cost": 0.6
+          },
+          {
+            "reason": "Specificity (1 formats)",
+            "cost": 0
+          },
+          {
+            "reason": "Connectivity (1 readers)",
+            "cost": 0.07924812503605781
+          },
+          {
+            "reason": "Any input surcharge",
+            "cost": 2
+          }
+        ],
+        "kind": "anyInput"
+      }
+    ]
+  },
+  "emptyHandler": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "emptyFormats": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "oneWay": {
+    "nodes": [
+      "image/png(png)",
+      "audio/wav(wav)",
+      "audio/mpeg(mp3)",
+      "application/zip(zip)"
+    ],
+    "edges": [
+      "image/png(png)->image/png(png):fmt:",
+      "image/png(png)->audio/mpeg(mp3):fmt:",
+      "audio/wav(wav)->image/png(png):fmt:",
+      "audio/wav(wav)->audio/mpeg(mp3):fmt:"
+    ]
+  },
+  "pq": [
+    "add0:0:1",
+    "add1:1:2",
+    "add2:1:3",
+    "poll:1:2",
+    "add3:3:3",
+    "add4:3:4",
+    "add5:3:5",
+    "poll:3:4",
+    "add6:5:5",
+    "add7:5:6",
+    "add8:5:7",
+    "poll:5:6",
+    "add9:8:7",
+    "add10:8:8",
+    "add11:8:9",
+    "poll:8:8",
+    "poll:2:7",
+    "poll:0:6",
+    "poll:9:5",
+    "poll:7:4",
+    "poll:6:3",
+    "poll:10:2",
+    "poll:11:1",
+    "poll:4:0"
+  ],
+  "pqTies": [
+    1,
+    4,
+    7,
+    8,
+    3,
+    6,
+    0,
+    2,
+    5
+  ],
+  "pqNaN": [
+    5,
+    2,
+    3,
+    0,
+    1,
+    4
+  ]
+}

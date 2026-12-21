@@ -1,0 +1,487 @@
+{
+  "initNodes": 8,
+  "initEdges": 41,
+  "pngToMp3": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "pngToMp3Strict": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "afterAddCat": [
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "afterUpdateCat": [
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "afterRemoveCat": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "beforeAdaptive": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "afterAdaptiveAdd": [
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3"
+  ],
+  "beforeAdaptiveRemove": [
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3"
+  ],
+  "afterAdaptiveRemove": [
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "canvasToBlob:png>FFmpeg:mp3"
+  ],
+  "pngToZip": [
+    "canvasToBlob:png>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>FFmpeg:mp4>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip"
+  ],
+  "zipToJpeg": [
+    [
+      "zip",
+      "ANY"
+    ]
+  ],
+  "anyToZip": [
+    [
+      "ANY",
+      "zip"
+    ]
+  ],
+  "pngToJpeg": [
+    [
+      "png",
+      "jpeg"
+    ]
+  ],
+  "toJpegTrue": [
+    [
+      "image/png(png)",
+      1.54
+    ],
+    [
+      "image/jpeg(jpeg)",
+      0
+    ],
+    [
+      "application/zip(zip)",
+      21
+    ],
+    [
+      "ANY(ANY)",
+      20
+    ]
+  ],
+  "toJpegFalse": [
+    [
+      "image/png(png)",
+      1.54
+    ],
+    [
+      "image/jpeg(jpeg)",
+      0
+    ]
+  ],
+  "debugFoundCount": 54,
+  "debugLast": {
+    "total": 10014.050195500087,
+    "costs": [
+      {
+        "step": 1,
+        "reason": "Base step",
+        "cost": 1
+      },
+      {
+        "step": 1,
+        "reason": "Category image → video (FFmpeg)",
+        "cost": 0.2
+      },
+      {
+        "step": 1,
+        "reason": "Specificity (4 formats)",
+        "cost": 0.1
+      },
+      {
+        "step": 1,
+        "reason": "Connectivity (1 readers)",
+        "cost": 0.1
+      },
+      {
+        "step": 2,
+        "reason": "Base step",
+        "cost": 1
+      },
+      {
+        "step": 2,
+        "reason": "Category video → audio (FFmpeg)",
+        "cost": 1.4
+      },
+      {
+        "step": 2,
+        "reason": "Specificity (4 formats)",
+        "cost": 0.1
+      },
+      {
+        "step": 2,
+        "reason": "Connectivity (1 readers)",
+        "cost": 0.1
+      },
+      {
+        "step": 2,
+        "reason": "Lossy ×1.4",
+        "cost": 1.0399999999999996
+      },
+      {
+        "step": 2,
+        "reason": "Adaptive image → video → audio",
+        "cost": 10000
+      },
+      {
+        "step": 3,
+        "reason": "Base step",
+        "cost": 1
+      },
+      {
+        "step": 3,
+        "reason": "Specificity (4 formats)",
+        "cost": 0.1
+      },
+      {
+        "step": 3,
+        "reason": "Connectivity (2 readers)",
+        "cost": 0.05
+      },
+      {
+        "step": 4,
+        "reason": "Base step",
+        "cost": 1
+      },
+      {
+        "step": 4,
+        "reason": "Category audio → image (meyda)",
+        "cost": 1
+      },
+      {
+        "step": 4,
+        "reason": "Specificity (3 formats)",
+        "cost": 0.07924812503605781
+      },
+      {
+        "step": 4,
+        "reason": "Connectivity (2 readers)",
+        "cost": 0.05
+      },
+      {
+        "step": 4,
+        "reason": "Lossy ×1.4",
+        "cost": 0.8516992500144229
+      },
+      {
+        "step": 5,
+        "reason": "Base step",
+        "cost": 1
+      },
+      {
+        "step": 5,
+        "reason": "Specificity (3 formats)",
+        "cost": 0.07924812503605781
+      },
+      {
+        "step": 5,
+        "reason": "Connectivity (1 readers)",
+        "cost": 0.1
+      },
+      {
+        "step": 6,
+        "reason": "Base step",
+        "cost": 1
+      },
+      {
+        "step": 6,
+        "reason": "Category image/vector/document → archive (sevenZip)",
+        "cost": 0.6
+      },
+      {
+        "step": 6,
+        "reason": "Specificity (1 formats)",
+        "cost": 0
+      },
+      {
+        "step": 6,
+        "reason": "Connectivity (1 readers)",
+        "cost": 0.1
+      },
+      {
+        "step": 6,
+        "reason": "Any input surcharge",
+        "cost": 2
+      }
+    ]
+  },
+  "eventsForPngZip": [
+    "searching|canvasToBlob:png",
+    "found|canvasToBlob:png>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:svg",
+    "found|canvasToBlob:png>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4",
+    "found|canvasToBlob:png>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg",
+    "searching|canvasToBlob:png>meyda:jpeg",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg>canvasToBlob:svg",
+    "searching|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg",
+    "searching|canvasToBlob:png>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "found|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav",
+    "found|canvasToBlob:png>meyda:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav",
+    "searching|canvasToBlob:png>meyda:jpeg>meyda:wav",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>meyda:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav>FFmpeg:mp3",
+    "found|canvasToBlob:png>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav>FFmpeg:mp4",
+    "found|canvasToBlob:png>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav",
+    "found|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav>meyda:jpeg",
+    "found|canvasToBlob:png>meyda:wav>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "searching|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4",
+    "searching|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav>FFmpeg:mp3>FFmpeg:mp4",
+    "found|canvasToBlob:png>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>meyda:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3",
+    "found|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4",
+    "found|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4",
+    "searching|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "found|canvasToBlob:png>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4",
+    "found|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "searching|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "found|canvasToBlob:png>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "found|canvasToBlob:png>meyda:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "found|canvasToBlob:png>canvasToBlob:svg>canvasToBlob:jpeg>meyda:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav",
+    "found|canvasToBlob:png>FFmpeg:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3",
+    "found|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4",
+    "found|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav>meyda:jpeg",
+    "found|canvasToBlob:png>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3>FFmpeg:mp4",
+    "found|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3",
+    "found|canvasToBlob:png>FFmpeg:wav>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3",
+    "found|canvasToBlob:png>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>FFmpeg:mp4",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>FFmpeg:mp4>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>FFmpeg:mp3>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>FFmpeg:mp3>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>sevenZip:zip",
+    "searching|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg",
+    "found|canvasToBlob:png>FFmpeg:mp4>FFmpeg:mp3>FFmpeg:wav>meyda:jpeg>canvasToBlob:svg>sevenZip:zip"
+  ]
+}

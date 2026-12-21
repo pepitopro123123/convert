@@ -1,0 +1,440 @@
+{
+  "goldenHex": "1faa2d6c68302d0b0000000b000000d6532f5820000968656c6c6f2e747874e8d348656c6c6f2c204c4841211f3e2d6c68302d000000000000000000002100200009656d7074792e62696e000028de2d6c68302d04000000040000007dbf905d200012c3b1616e64c3ba2fe695b0e68dae2e74787410e0000102fffeea2d6c68302d0100000001000000a228c5002000e8c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a941c20700",
+  "golden": {
+    "ok": true,
+    "warnings": [],
+    "files": [
+      {
+        "filename": "hello.txt",
+        "originalSize": 11,
+        "compressedSize": 11,
+        "time": "2024-01-15T13:30:44.000Z",
+        "local": "Mon Jan 15 2024 10:30:44 GMT-0300 (hora de verano de Chile)",
+        "crc": 54248,
+        "method": "-lh0-",
+        "os": 0,
+        "data": [
+          72,
+          101,
+          108,
+          108,
+          111,
+          44,
+          32,
+          76,
+          72,
+          65,
+          33
+        ]
+      },
+      {
+        "filename": "empty.bin",
+        "originalSize": 0,
+        "compressedSize": 0,
+        "time": "1980-01-01T03:00:00.000Z",
+        "local": "Tue Jan 01 1980 00:00:00 GMT-0300 (hora de verano de Chile)",
+        "crc": 0,
+        "method": "-lh0-",
+        "os": 0,
+        "data": []
+      },
+      {
+        "filename": "ñandú/数据.txt",
+        "originalSize": 4,
+        "compressedSize": 4,
+        "time": "2026-12-17T02:59:58.000Z",
+        "local": "Wed Dec 16 2026 23:59:58 GMT-0300 (hora de verano de Chile)",
+        "crc": 57360,
+        "method": "-lh0-",
+        "os": 0,
+        "data": [
+          0,
+          1,
+          2,
+          255
+        ]
+      },
+      {
+        "filename": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+        "originalSize": 1,
+        "compressedSize": 1,
+        "time": "1980-06-05T09:05:04.000Z",
+        "local": "Thu Jun 05 1980 05:05:04 GMT-0400 (hora estándar de Chile)",
+        "crc": 49729,
+        "method": "-lh0-",
+        "os": 0,
+        "data": [
+          7
+        ]
+      }
+    ]
+  },
+  "timeZone": "America/Santiago",
+  "timeZoneOffset": 180,
+  "crc16": [
+    [
+      "",
+      "none"
+    ]
+  ],
+  "cases": {
+    "empty": {
+      "ok": true,
+      "warnings": [],
+      "files": []
+    },
+    "endMarkerOnly": {
+      "ok": true,
+      "warnings": [],
+      "files": []
+    },
+    "truncatedHeader": {
+      "ok": false,
+      "errorName": "EOFError",
+      "errorMessage": "Unexpected end of file.",
+      "warnings": []
+    },
+    "badMagic": {
+      "ok": false,
+      "errorName": "BadMagicError",
+      "errorMessage": "Invalid LZH entry header.",
+      "warnings": []
+    },
+    "tooLarge": {
+      "ok": false,
+      "errorName": "Error",
+      "errorMessage": "LZH entry is too large (104857601 bytes).",
+      "warnings": []
+    },
+    "compressedBounds": {
+      "ok": false,
+      "errorName": "EOFError",
+      "errorMessage": "Compressed data extends beyond file bounds: need 10 bytes, only 3 available",
+      "warnings": []
+    },
+    "unsupportedMethod": {
+      "ok": false,
+      "errorName": "Error",
+      "errorMessage": "Unsupported LZH compression method: -lh2-",
+      "warnings": []
+    },
+    "directory": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "dir",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lhd-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "lh5Synthetic": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "lh5.bin",
+          "originalSize": 6,
+          "compressedSize": 6,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 1234,
+          "method": "-lh5-",
+          "os": 0,
+          "data": [
+            65,
+            66,
+            67,
+            65,
+            66,
+            67
+          ]
+        }
+      ]
+    },
+    "lh1Synthetic": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "lh1.bin",
+          "originalSize": 6,
+          "compressedSize": 4,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh1-",
+          "os": 0,
+          "data": [
+            65,
+            65,
+            65,
+            65,
+            65,
+            65
+          ]
+        }
+      ]
+    },
+    "sanitizeControl": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "unnamed",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "sanitizeNbsp": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "x",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "sanitizeSpaces": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "hi.txt",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "sanitizeInteriorNull": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "a",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "dosMonthZero": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "f",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "1979-12-01T03:00:00.000Z",
+          "local": "Sat Dec 01 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "dosDayZeroLeap": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "f",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "2024-02-29T03:00:00.000Z",
+          "local": "Thu Feb 29 2024 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "dosTimeRollover": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "f",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "2024-01-02T11:04:02.000Z",
+          "local": "Tue Jan 02 2024 08:04:02 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "dosFeb30NonLeap": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "f",
+          "originalSize": 0,
+          "compressedSize": 0,
+          "time": "2025-03-02T03:00:00.000Z",
+          "local": "Sun Mar 02 2025 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": []
+        }
+      ]
+    },
+    "level1Ext": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "a.txt",
+          "originalSize": 2,
+          "compressedSize": 2,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 3,
+          "data": [
+            88,
+            89
+          ]
+        }
+      ]
+    },
+    "level1NoExt": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "a.txt",
+          "originalSize": 2,
+          "compressedSize": 2,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 0,
+          "data": [
+            88,
+            89
+          ]
+        }
+      ]
+    },
+    "level2": {
+      "ok": true,
+      "warnings": [],
+      "files": [
+        {
+          "filename": "a.txt",
+          "originalSize": 2,
+          "compressedSize": 2,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 0,
+          "method": "-lh0-",
+          "os": 1,
+          "data": [
+            88,
+            89
+          ]
+        }
+      ]
+    },
+    "damagedMagicSecond": {
+      "ok": true,
+      "warnings": [
+        "Archive is damaged, only got the first 1 file(s): Invalid LZH entry header."
+      ],
+      "files": [
+        {
+          "filename": "ok.txt",
+          "originalSize": 2,
+          "compressedSize": 2,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 1234,
+          "method": "-lh0-",
+          "os": 0,
+          "data": [
+            88,
+            89
+          ]
+        }
+      ]
+    },
+    "damagedTruncatedSecond": {
+      "ok": true,
+      "warnings": [
+        "Archive is damaged, only got the first 1 file(s): Unexpected end of file."
+      ],
+      "files": [
+        {
+          "filename": "ok.txt",
+          "originalSize": 2,
+          "compressedSize": 2,
+          "time": "1979-11-30T03:00:00.000Z",
+          "local": "Fri Nov 30 1979 00:00:00 GMT-0300 (hora de verano de Chile)",
+          "crc": 1234,
+          "method": "-lh0-",
+          "os": 0,
+          "data": [
+            88,
+            89
+          ]
+        }
+      ]
+    },
+    "nonDamagedErrorSecond": {
+      "ok": false,
+      "errorName": "Error",
+      "errorMessage": "LZH entry is too large (104857601 bytes).",
+      "warnings": []
+    }
+  },
+  "lh1Compressed": [
+    131,
+    0,
+    128,
+    0
+  ],
+  "hasCRC16Export": "undefined"
+}

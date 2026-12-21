@@ -1,0 +1,18 @@
+[package]
+name = "convert-gui"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+description = "Native desktop GUI for the Rust port of p2r3/convert"
+publish = false
+
+[[bin]]
+name = "convert-gui"
+path = "src/main.rs"
+
+[dependencies]
+convert-cli = { path = "../convert-cli" }
+convert-core = { path = "../convert-core" }
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "accesskit", "clipboard"] }
+rfd = "0.18"
+serde_json = "1"

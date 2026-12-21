@@ -1,0 +1,93 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/Settings.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "settings-rs",
+  "exports": [
+    {
+      "name": "isShared",
+      "file": "src/Settings.ts",
+      "line": 110,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "qualifyKey",
+      "file": "src/Settings.ts",
+      "line": 112,
+      "params": [
+        {
+          "name": "handler",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "numberOption",
+      "file": "src/Settings.ts",
+      "line": 61,
+      "reason": "uses `K`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "stringOption",
+      "file": "src/Settings.ts",
+      "line": 67,
+      "reason": "uses `K`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "isValidOption",
+      "file": "src/Settings.ts",
+      "line": 80,
+      "reason": "uses `OptionDisplay`, which mentions `SettingCategories`, a class or library type"
+    },
+    {
+      "name": "sanitizeOptions",
+      "file": "src/Settings.ts",
+      "line": 101,
+      "reason": "uses `FileFormat`, which mentions `Category`, a class or library type"
+    },
+    {
+      "name": "pathSupportsOptions",
+      "file": "src/Settings.ts",
+      "line": 130,
+      "reason": "uses `ConvertPathNode`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "distributeOptions",
+      "file": "src/Settings.ts",
+      "line": 135,
+      "reason": "uses `ConvertPathNode`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    }
+  ],
+  "allocator": "rusty_alloc",
+  "end_state": "scaffold"
+}

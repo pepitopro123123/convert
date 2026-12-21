@@ -1,0 +1,145 @@
+{
+ "{\"name\":\"photo.png\"}": {
+  "candidates": [
+   "image/png"
+  ],
+  "loose": [
+   "png:exact"
+  ],
+  "strict": [
+   "png:exact"
+  ],
+  "best": [
+   "png"
+  ]
+ },
+ "{\"name\":\"photo.png\",\"type\":\"image/png\"}": {
+  "candidates": [
+   "image/png"
+  ],
+  "loose": [
+   "png:exact"
+  ],
+  "strict": [
+   "png:exact"
+  ],
+  "best": [
+   "png"
+  ]
+ },
+ "{\"name\":\"photo.JPG\"}": {
+  "candidates": [
+   "image/jpeg"
+  ],
+  "loose": [
+   "jpeg:exact"
+  ],
+  "strict": [
+   "jpeg:exact"
+  ],
+  "best": [
+   "jpeg"
+  ]
+ },
+ "{\"name\":\"photo.jpg\",\"type\":\" image/jpeg \"}": {
+  "candidates": [
+   "image/jpeg"
+  ],
+  "loose": [
+   "jpeg:exact"
+  ],
+  "strict": [
+   "jpeg:exact"
+  ],
+  "best": [
+   "jpeg"
+  ]
+ },
+ "{\"name\":\"weird.bin\",\"type\":\"audio/x-wav\"}": {
+  "candidates": [
+   "audio/wav",
+   "application/octet-stream"
+  ],
+  "loose": [],
+  "strict": [],
+  "best": []
+ },
+ "{\"name\":\"movie.mov\"}": {
+  "candidates": [
+   "video/quicktime",
+   "video/mp4"
+  ],
+  "loose": [
+   "mp4:mime"
+  ],
+  "strict": [
+   "mp4:mime"
+  ],
+  "best": [
+   "mp4"
+  ]
+ },
+ "{\"name\":\"movie.qt\",\"type\":\"video/mp4\"}": {
+  "candidates": [
+   "video/mp4",
+   "video/quicktime"
+  ],
+  "loose": [
+   "mp4:mime"
+  ],
+  "strict": [
+   "mp4:mime"
+  ],
+  "best": [
+   "mp4"
+  ]
+ },
+ "{\"name\":\"folder.video/movie.png\"}": {
+  "candidates": [
+   "image/png"
+  ],
+  "loose": [
+   "png:exact"
+  ],
+  "strict": [
+   "png:exact"
+  ],
+  "best": [
+   "png"
+  ]
+ },
+ "{\"name\":\"noext\"}": {
+  "candidates": [],
+  "loose": [],
+  "strict": [],
+  "best": []
+ },
+ "{\"name\":\"folder/noext\"}": {
+  "candidates": [],
+  "loose": [],
+  "strict": [],
+  "best": []
+ },
+ "{\"name\":\"archive.tar.gz\"}": {
+  "candidates": [
+   "application/gzip"
+  ],
+  "loose": [],
+  "strict": [],
+  "best": []
+ },
+ "{\"name\":\"x\",\"type\":\"audio/x-wav\"}": {
+  "candidates": [
+   "audio/wav"
+  ],
+  "loose": [],
+  "strict": [],
+  "best": []
+ },
+ "{\"name\":\"x\",\"type\":\"   \"}": {
+  "candidates": [],
+  "loose": [],
+  "strict": [],
+  "best": []
+ }
+}
