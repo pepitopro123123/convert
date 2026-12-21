@@ -6,10 +6,13 @@ tooling were removed from `master`, and this Cargo workspace moved from `rust/` 
 repository root. Run builds and tests from the repo root.
 Repo: cloned from upstream `p2r3/convert` at `e74a00f` (`C:\Users\Mysticcc\convert`); the Rust
 port is committed (`a65a746`, rebased on fork `master` `1546255`) and pushed to the fork
-`https://github.com/pepitopro123123/convert` (`master`). Public release (empty body):
-`https://github.com/pepitopro123123/convert/releases/tag/rust-port-v0.1.0` with assets
-`convert-gui.exe` (12,026,368 B), `convert-rs.exe` (2,297,856 B), `convert-gui.ico` (35,099 B),
-downloads hash-verified against local files.
+`https://github.com/pepitopro123123/convert` (`master`, cleanup commit `aad90da`). Public
+release (empty body, ADR-019): `https://github.com/pepitopro123123/convert/releases/tag/v0.1.0`,
+title "Convert to it! Rust Port v0.1.0", assets `convert-gui.exe` (12,026,368 B),
+`convert-rs.exe` (2,297,856 B), `convert-gui.ico` (35,099 B),
+`convert-v0.1.0-windows-x64.zip` (+ stable alias `convert-windows-x64.zip`),
+`convert-v0.1.0-sources.zip` and `SHA256SUMS.txt`, all re-downloaded and hash-verified
+against the published checksums.
 Workspace crates: `convert-core` (library) + `convert-cli` (native binary
 `convert-rs.exe`, done - see ADR-013) + `convert-gui` (native desktop GUI mirroring the
 original "Convert to it!" UI, `convert-gui.exe`, done - see ADR-016/ADR-017). Installed CLI:
@@ -207,7 +210,7 @@ SHA-256 `F8CDE25A587B7208B477492EA40C82CC83DC438B8D46349F2C95C2E24762796E`, inst
 same `.local\bin` path; window "Convert" 1020x880, simplified single-page form (file list,
 target combo, overwrite checkbox, results card with "Abrir").
 
-## Decisions (ADR-001..018 in `DECISIONS.md`)
+## Decisions (ADR-001..019 in `DECISIONS.md`)
 
 - ADR-001/002: Cargo workspace at the repository root with `convert-core`; Preact UI, worker glue and
   `Converter.ts` out of scope until core complete. No Electron.
@@ -215,6 +218,11 @@ target combo, overwrite checkbox, results card with "Abrir").
   tooling and workflows were removed from `master`; the Cargo workspace moved from `rust/` to the
   repository root; `README.md` and `LICENSE` stay at the root. No Rust source or test referenced
   files outside the old `rust/` tree.
+- ADR-019 (2026-12-21): release publishing aligned with the reference Rust repos: SemVer tag
+  `vX.Y.Z` and clean release title, body kept empty per the user's public-release rule,
+  versioned portable bundle + stable alias, Rust-only sources archive from the tag, and
+  `SHA256SUMS.txt`. Release `490534926` renamed in place from `rust-port-v0.1.0` to
+  `v0.1.0`; `scripts/package-release.ps1` reproduces the asset set.
 - ADR-003..004: exact TS semantics for core, sync `FormatHandler` + sync `search_path` iterator,
   `detect_formats` empty-on-no-match deviation.
 - ADR-005: sync core API (`SearchPathOptions::is_cancelled` polled every 1000 iterations).

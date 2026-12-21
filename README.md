@@ -47,13 +47,17 @@ Grab the latest Windows x64 build from the [Releases](https://github.com/pepitop
 
 | | Windows x64 |
 | :-- | :-- |
+| **Portable bundle** | [`convert-windows-x64.zip`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-windows-x64.zip) — GUI, CLI, icon, README and LICENSE in one archive |
 | **Desktop GUI** | [`convert-gui.exe`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-gui.exe) — single executable, no installer needed |
 | **Command line** | [`convert-rs.exe`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-rs.exe) — terminal converter built on the same engine |
 | **App icon** | [`convert-gui.ico`](https://github.com/pepitopro123123/convert/releases/latest/download/convert-gui.ico) — optional icon for a desktop shortcut |
 
 > **Notes**
+> - Each release uses a SemVer tag (`vX.Y.Z`) and attaches a versioned portable bundle (`convert-vX.Y.Z-windows-x64.zip`), a Rust-only source archive (`convert-vX.Y.Z-sources.zip`) and `SHA256SUMS.txt` with the SHA-256 of every asset.
+> - `convert-windows-x64.zip` is a stable alias that always points to the latest portable bundle.
 > - The executables are currently unsigned, so Windows SmartScreen may warn about an unknown publisher.
 > - Keep the CLI binary named `convert-rs.exe`. Windows already ships `C:\Windows\System32\convert.exe`, which shadows a binary named `convert` on `PATH`.
+> - Verify downloads with `Get-FileHash .\convert-gui.exe -Algorithm SHA256` against the release's `SHA256SUMS.txt`.
 
 ## Desktop GUI
 
@@ -143,9 +147,9 @@ convert/
 │                   format catalog and ranking, worker pipeline, embedded Inter fonts
 ├── settings-rs/    Verification crate for the original Settings.ts semantics with recorded
 │                   cases (separate excluded crate, not part of the default workspace tests)
-├── scripts/        Porting-time data generators for shared format and MIME tables
+├── scripts/        Release packaging (package-release.ps1) and porting-time data generators
 ├── docs/           README assets and application screenshots
-├── DECISIONS.md    Architecture decision records (ADR-001..ADR-018)
+├── DECISIONS.md    Architecture decision records (ADR-001..ADR-019)
 ├── HANDOFF.md      Status, verification evidence, next steps and gotchas
 ├── MAP.md          Source-to-Rust mapping per module
 └── GLOSSARY.md     Glossary of original and Rust names
@@ -170,6 +174,30 @@ cargo test --workspace --no-fail-fast
 ```
 
 The release binaries are written to `target\release\convert-gui.exe` and `target\release\convert-rs.exe`.
+
+### Release packaging
+
+Release assets are reproducible with [`scripts/package-release.ps1`](scripts/package-release.ps1). It builds the workspace (unless `-SkipBuild` is passed), writes the two executables and icon, creates the versioned portable bundle plus stable alias, generates the Rust-only source archive from the release tag with `git archive`, and writes `SHA256SUMS.txt`:
+
+```powershell
+# build from source, then package target\release
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\package-release.ps1 -Version 0.1.0
+
+# or package the already installed binaries in %USERPROFILE%\.local\bin
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\package-release.ps1 -Version 0.1.0 -SkipBuild
+```
+
+Assets are written to `target\release-assets\v0.1.0\`:
+
+```text
+convert-gui.exe
+convert-rs.exe
+convert-gui.ico
+convert-v0.1.0-windows-x64.zip
+convert-windows-x64.zip
+convert-v0.1.0-sources.zip
+SHA256SUMS.txt
+```
 
 ## Testing & verification
 
@@ -207,7 +235,7 @@ Fixtures under `convert-core/tests/fixtures/` were generated from the original T
 | Document | What it covers |
 | :-- | :-- |
 | [`HANDOFF.md`](HANDOFF.md) | Current port status, verified behavior, next steps and gotchas |
-| [`DECISIONS.md`](DECISIONS.md) | Architecture decision records (ADR-001..ADR-018) |
+| [`DECISIONS.md`](DECISIONS.md) | Architecture decision records (ADR-001..ADR-019) |
 | [`MAP.md`](MAP.md) | Mapping from original TypeScript modules to Rust crates and tests |
 | [`GLOSSARY.md`](GLOSSARY.md) | Original and Rust terminology |
 

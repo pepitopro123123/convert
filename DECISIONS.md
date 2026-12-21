@@ -624,8 +624,9 @@ Decision:
   and porting notes still mention the original TS paths.
 - Keep upstream attribution and GPL-2.0-or-later license; upstream source remains available at
   `p2r3/convert`. Existing release assets (`convert-gui.exe`, `convert-rs.exe`,
-  `convert-gui.ico`) are unchanged; the empty-body release stays, and tag `rust-port-v0.1.0` is
-  repointed to this cleanup commit so GitHub's generated "Source code" archives are Rust-only.
+  `convert-gui.ico`) are unchanged; the empty-body release stays, and its tag is repointed to
+  this cleanup commit so GitHub's generated "Source code" archives are Rust-only (the tag was
+  later renamed `v0.1.0` by ADR-019).
   History is not rewritten, so prior commits still contain the upstream files.
 
 Verification (2026-12-21, fresh clone of fork `master` at `a494c53` with this cleanup applied):
@@ -649,4 +650,75 @@ Consequences:
   upstream handlers now requires consulting `p2r3/convert` (or a separate checkout) as external
   reference, consistent with the oracle workflow already used.
 - GitHub's automatic source archives attached to the release match the Rust-only tree once
-  `rust-port-v0.1.0` is repointed; contributor history and upstream attribution remain intact.
+  the release tag is repointed (done at `v0.1.0`, ADR-019); contributor history and upstream
+  attribution remain intact.
+
+## ADR-019: Release publishing convention (SemVer tag, portable bundles, checksums)
+
+Status: accepted (2026-12-21).
+
+Context: the first published release (`id 490534926`) used tag `rust-port-v0.1.0`, title
+"Rust port v0.1.0 (convert-gui + convert-rs)" and three bare assets (`convert-gui.exe`,
+`convert-rs.exe`, `convert-gui.ico`) with an empty body. A review of three reference Rust
+repositories showed their common publishing style:
+
+- `aliumutidiz/frame-rust`: SemVer tag `v2.3.2`, title `frame-rust v2.3.2`, ~1.7 KB
+  "What's New" body, versioned portable zip + MSI + `SHA256SUMS.txt`.
+- `morluto/rea`: release-please tags `rea-agents-7.2.0`, release-please changelog body, no
+  binary assets (npm distribution).
+- `sheetau/towavue`: SemVer tag `v1.1.0`, direct download link + user-facing bullets in the
+  body, assets `SHA256SUMS.txt`, versioned sources zip, versioned installer, stable alias
+  (`towavue-setup.exe`) and updater files.
+
+What fits this repo is the shared convention: SemVer tags, clean `product vX.Y.Z` titles,
+versioned archives with stable aliases and a `SHA256SUMS.txt` file. The reference bodies are
+changelogs/descriptions, which the user's public-GitHub release rule forbids here (public
+release bodies must stay empty: title + assets only). Technical notes stay in `HANDOFF.md`
+and `DECISIONS.md`, not in the release body.
+
+Decision:
+
+- Use SemVer tags `vMAJOR.MINOR.PATCH`; the current release tag is `v0.1.0`.
+- Release title: `Convert to it! Rust Port v0.1.0`. Body: empty (user policy).
+- Publish seven assets per release:
+  - unchanged binaries/icon: `convert-gui.exe` (12,026,368 B), `convert-rs.exe` (2,297,856 B),
+    `convert-gui.ico` (35,099 B);
+  - portable bundle `convert-v0.1.0-windows-x64.zip` (both executables, icon, `README.md` and
+    `LICENSE` under `convert-v0.1.0/`) plus stable alias `convert-windows-x64.zip`;
+  - Rust-only source archive `convert-v0.1.0-sources.zip` generated with
+    `git archive --format=zip --prefix=convert-v0.1.0/ v0.1.0` (exact tagged tree);
+  - `SHA256SUMS.txt` with lowercase SHA-256 hashes (`<hash>  <name>`, LF) for the other six
+    assets, including the stable alias, following the frame-rust/towavue convention.
+- Add `scripts/package-release.ps1` (PowerShell 5.1-compatible) to build (or reuse with
+  `-SkipBuild`) and write the asset set into `target\release-assets\v<version>\`. It falls
+  back to `HEAD` with a warning when the tag is absent.
+- Rename the existing GitHub release in place (same release id, so existing asset IDs and
+  download counters stay): `tag_name` `rust-port-v0.1.0` -> `v0.1.0`, title updated, body
+  still empty. Repoint the tag from `a65a746` to the final docs/tooling commit and delete the
+  old remote tag. New assets are uploaded to the same release; the original three remain
+  untouched and keep their hashes.
+
+Verification (2026-12-21, after pushing the final commit and tag `v0.1.0`):
+
+- GitHub release `490534926` reports tag `v0.1.0`, title `Convert to it! Rust Port v0.1.0`,
+  body length 0 and 7 uploaded assets; `releases/tag/v0.1.0` resolves, the release badge shows
+  `v0.1.0` and the old tag is removed.
+- After re-downloading, every file listed in `SHA256SUMS.txt` matches its checksum, the
+  original three assets still match their previous hashes, the bundle zip contains exactly
+  the expected five files under `convert-v0.1.0/`, and the sources zip contains only the
+  Rust-port tracked files (no upstream web files).
+- The packaging script produced the uploaded assets from the installed copies in
+  `%USERPROFILE%\.local\bin` with `-SkipBuild`, keeping hashes consistent with the
+  already-uploaded executables (`aad90da` clean rebuild hashes differ, so installed copies
+  are the source of truth for this release).
+
+Consequences:
+
+- Release URLs and assets are predictable (`/releases/latest/download/convert-windows-x64.zip`,
+  versioned archives per tag) and checksum-verifiable like the reference repos.
+- Release bodies stay blank on the public repo; users and maintainers read `README.md` and the
+  repo docs for behavior changes. If the policy ever changes, a body can be filled from
+  `HANDOFF.md`/`DECISIONS.md` without touching assets.
+- Future releases repeat: commit docs/code, tag `vX.Y.Z`, push, create/publish the release
+  with an empty body, run `scripts\package-release.ps1 -Version X.Y.Z -SkipBuild` (or without
+  `-SkipBuild` for a fresh build), upload the seven assets and re-verify downloaded hashes.
