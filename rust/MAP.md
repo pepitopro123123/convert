@@ -141,7 +141,8 @@ verified (process `C:\Users\Mysticcc\.local\bin\convert-gui.exe`, window `Conver
 Release evidence (2026-12-20, ADR-017): `cargo build --release -p convert-gui` produced
 `target/release/convert-gui.exe` (12,026,368 bytes, SHA-256
 `36DF478D0FAFF96590025A4AEE0233A8691B0B6FFBC41018EFD99A2B44C74881`), copied identically to
-`C:\Users\Mysticcc\.local\bin\convert-gui.exe`; `convert-gui.ico` (35,099 bytes) unchanged;
+`C:\Users\Mysticcc\.local\bin\convert-gui.exe`; `convert-gui.ico` (35,099 bytes, SHA-256
+`1A8953E1139302AB5FB9E496A7E935A5BA67D206C556E3D715F9464AF5AF0A55`) unchanged;
 desktop shortcut `C:\Users\Mysticcc\Desktop\convert.lnk` targets the installed exe (workdir
 `C:\Users\Mysticcc`, icon `convert-gui.ico,0`). Release smoke with real mouse/keyboard steps
 (`gui-steps.ps1`): launch with `sample.toon` → pick page → click `.JSON` card → `Convert` →
@@ -155,7 +156,10 @@ extensions), search `json` → 2 formats, search `wav` → 1 format, direction T
 `pick2.png`, `panel.png`, `popup-help.png`, `popup-settings.png`, `popup-invalid.png`,
 `search-json.png`, `s2-wav.png`, `dir-to.png`, `light-upload.png`, `run-error2.png`,
 `rel-pick.png`, `rel-run.png`, `step-selected.png`, `installed-upload.png`). `convert-rs.exe`
-untouched (2,297,856 bytes, SHA-256 `58EA3D2B...E96FDEDB`).
+untouched (2,297,856 bytes, SHA-256 `58EA3D2BA57B3F8095DAD0E724FD53205A2F6BB89597FAFD43B216D8E96FDEDB`).
+Published on fork `pepitopro123123/convert`: commit `a65a746` on `master`, tag/release
+`rust-port-v0.1.0` (body length 0) with the three assets, all re-downloaded and SHA-256
+matched to the local installed copies.
 
 ## Open questions / next steps
 

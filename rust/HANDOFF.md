@@ -2,7 +2,11 @@
 
 Date: 2026-12-20
 Repo: cloned from upstream `p2r3/convert` at `e74a00f` (`C:\Users\Mysticcc\convert`); the Rust
-port is committed and pushed to the fork `https://github.com/pepitopro123123/convert` (`master`).
+port is committed (`a65a746`, rebased on fork `master` `1546255`) and pushed to the fork
+`https://github.com/pepitopro123123/convert` (`master`). Public release (empty body):
+`https://github.com/pepitopro123123/convert/releases/tag/rust-port-v0.1.0` with assets
+`convert-gui.exe` (12,026,368 B), `convert-rs.exe` (2,297,856 B), `convert-gui.ico` (35,099 B),
+downloads hash-verified against local files.
 Workspace crates: `rust/convert-core` (library) + `rust/convert-cli` (native binary
 `convert-rs.exe`, done - see ADR-013) + `rust/convert-gui` (native desktop GUI mirroring the
 original "Convert to it!" UI, `convert-gui.exe`, done - see ADR-016/ADR-017). Installed CLI:
